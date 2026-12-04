@@ -1,5 +1,7 @@
 import csv
 
+import pandas as pd
+
 from main import parse_csvs, calcular_tercera_fuerza
 
 def generate_positions_csv(provincias):
@@ -8,7 +10,7 @@ def generate_positions_csv(provincias):
         if terceras_fuerzas is None:
             terceras_fuerzas = calcular_tercera_fuerza(provincias[nombre]['Data'], nombre)
         else:
-            terceras_fuerzas = terceras_fuerzas.append(calcular_tercera_fuerza(provincias[nombre]['Data'], nombre))
+            terceras_fuerzas = pd.concat([terceras_fuerzas, calcular_tercera_fuerza(provincias[nombre]['Data'], nombre)])
 
     with open('positions.csv', 'w', newline='') as csvfile:
         writer = csv.writer(csvfile, delimiter=';')
@@ -24,7 +26,7 @@ def generate_contested_csv(provincias):
         writer.writerow(['Provincia', 'Parejo'])
 
         for nombre in provincias:
-            votos_totales = provincias[nombre]['Data'].groupby('Agrupacion').sum()['votos'].reset_index(name='votos').sum()['votos']
+            votos_totales = provincias[nombre]['Data'].groupby('Agrupacion')['votos'].sum().reset_index(name='votos').sum()['votos']
             df = provincias[nombre]['Data'].iloc[:3]
             df.loc[:, 'votos'] = df['votos'].apply(lambda x: x/votos_totales)
 
@@ -36,7 +38,7 @@ def generate_contested_csv(provincias):
 
 provincias = parse_csvs()
 for nombre in provincias:
-    provincias[nombre]['Data'] = provincias[nombre]['Data'].groupby('Agrupacion').sum()['votos'].reset_index(
+    provincias[nombre]['Data'] = provincias[nombre]['Data'].groupby('Agrupacion')['votos'].sum().reset_index(
         name='votos').sort_values('votos', ascending=False).reset_index()
 generate_positions_csv(provincias)
 generate_contested_csv(provincias)

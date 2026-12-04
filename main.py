@@ -25,12 +25,12 @@ def calcular_tercera_fuerza(provincia_df, nombre):
     frente_de_todos = [ 'FRENTE DE TODOS',
                         'FRENTE CIVICO POR SANTIAGO']
 
-    votos_totales = provincia_df.groupby('Agrupacion').sum()['votos'].reset_index(name='votos').sum()['votos']
+    votos_totales = provincia_df.groupby('Agrupacion')['votos'].sum().reset_index(name='votos').sum()['votos']
     
     provincia_df = provincia_df.loc[  (~provincia_df['Agrupacion'].isin(juntos_por_el_cambio)) & 
                                         (~provincia_df['Agrupacion'].isin(frente_de_todos)) & 
                                         (provincia_df['Agrupacion'] != 'NaN')
-                                    ].groupby('Agrupacion').sum()['votos'].reset_index(name='votos')
+                                    ].groupby('Agrupacion')['votos'].sum().reset_index(name='votos')
 
     my_filter = provincia_df['votos'] == provincia_df['votos'].max()
     provincia_df = provincia_df[my_filter]
@@ -41,7 +41,7 @@ def calcular_tercera_fuerza(provincia_df, nombre):
 
 def calcular_participacion(provincia_df, nombre, electores):
     votantes = provincia_df.loc[provincia_df['Cargo'] == 'DIPUTADOS NACIONALES'
-                                ].groupby('Agrupacion').sum()['votos'].reset_index(name='votos').sum()['votos']
+                                ].groupby('Agrupacion')['votos'].sum().reset_index(name='votos').sum()['votos']
 
     provincia_df['Provincia'] = nombre
     provincia_df['participacion'] = votantes / electores
@@ -55,15 +55,15 @@ def parse_csvs():
     e = 'Electores' 
 
     bsas = pd.read_csv("csv/Buenos Aires_0.csv", delimiter=delimiter, dtype=dtype)
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_1_1.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_1_2.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_2.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_3_1.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_3_2.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_4.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_5.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_6.csv", delimiter=delimiter, dtype=dtype))
-    bsas = bsas.append(pd.read_csv("csv/Buenos Aires_7.csv", delimiter=delimiter, dtype=dtype))
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_1_1.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_1_2.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_2.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_3_1.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_3_2.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_4.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_5.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_6.csv", delimiter=delimiter, dtype=dtype)])
+    bsas = pd.concat([bsas, pd.read_csv("csv/Buenos Aires_7.csv", delimiter=delimiter, dtype=dtype)])
     nombre = 'Buenos Aires'
     provincias[nombre] = {}
     provincias[nombre][d] = bsas
@@ -219,7 +219,7 @@ def grafico_terceras_fuerzas(provincias):
         if terceras_fuerzas is None:
             terceras_fuerzas = calcular_tercera_fuerza(provincias[nombre]['Data'], nombre)
         else:
-            terceras_fuerzas = terceras_fuerzas.append(calcular_tercera_fuerza(provincias[nombre]['Data'], nombre))
+            terceras_fuerzas = pd.concat([terceras_fuerzas, calcular_tercera_fuerza(provincias[nombre]['Data'], nombre)])
 
     fig = px.choropleth_mapbox(terceras_fuerzas,
                             geojson = gj,
@@ -246,7 +246,7 @@ def grafico_participacion(provincias):
         if participacion is None:
             participacion = calcular_participacion(provincias[nombre]['Data'], nombre, provincias[nombre]['Electores'])
         else:
-            participacion = participacion.append(calcular_participacion(provincias[nombre]['Data'], nombre, provincias[nombre]['Electores']))
+            participacion = pd.concat([participacion, calcular_participacion(provincias[nombre]['Data'], nombre, provincias[nombre]['Electores'])])
 
     minima = participacion['participacion'].min()
     maxima = participacion['participacion'].max()
