@@ -15,7 +15,7 @@ for pathname in os.listdir("csv"):
         "file":"csv/"+pathname,
         "name":name
     })
-with open("partidosInCharge.json") as fr:
+with open("partidosInCharge.json", encoding="utf-8") as fr:
     partidos_in_charge = json.load(fr)
 d = {}
 partidos = []
