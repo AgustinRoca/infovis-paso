@@ -9,7 +9,7 @@ jobs:
   smoke:
     runs-on: ubuntu-latest
     steps:
-      # The full data set is about 900 MB; one small province is enough to check the code
+      # The full data set is about 900 MB; three small provinces are enough to check the code
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
@@ -17,7 +17,10 @@ jobs:
             /requirements.txt
             /partidosInCharge.json
             /csv/Catamarca.csv
+            /csv/San Luis.csv
+            /csv/Neuqu*n.csv
             /geojson/
+            /tests/
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -25,21 +28,5 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m py_compile main.py csv_for_r.py generate_json.py
-      - name: Compute third force, turnout and the map for one province
-        run: |
-          python - <<'PY'
-          import pandas as pd
-          import plotly.express as px
-          import geojson
-          import main
-
-          df = pd.read_csv("csv/Catamarca.csv", delimiter=";", dtype={"votos": int, "IdCircuito": str})
-          tercera = main.calcular_tercera_fuerza(df, "Catamarca")
-          participacion = main.calcular_participacion(df.copy(), "Catamarca", 327478)
-          print(tercera)
-          print(participacion["participacion"].iloc[0])
-          with open("geojson/ProvinciasArgentina.geojson", encoding="utf-8") as f:
-              gj = geojson.load(f)
-          px.choropleth_mapbox(tercera, geojson=gj, locations="Provincia", color="votos",
-                               featureidkey="properties.nombre")
-          PY
+      - name: Check turnout, third party, positions, parejo and observableData.json against stdlib sums
+        run: python tests/test_paso.py

@@ -1,0 +1,30 @@
+name: Regenerate outputs
+
+# Regenerates positions.csv, parejo.csv and observableData.json from the full data set (about 900 MB) and fails if
+# they differ from the committed ones
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.py"
+      - partidosInCharge.json
+      - requirements.txt
+      - "csv/**"
+      - "geojson/**"
+      - .github/workflows/regenerate.yml
+  workflow_dispatch:
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python csv_for_r.py
+      - run: python generate_json.py > /dev/null
+      - name: The committed outputs must match
+        run: git diff --exit-code -- positions.csv parejo.csv observableData.json

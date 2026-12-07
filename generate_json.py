@@ -3,7 +3,7 @@ import os
 import json
 
 pathnames=[]
-for pathname in os.listdir("csv"):
+for pathname in sorted(os.listdir("csv")):  # ordenado, para que el JSON no cambie entre corridas
     name = os.path.splitext(pathname)[0]
     try:
         place_of_underscore = name.index("_")
@@ -44,17 +44,17 @@ for p in pathnames:
                 votos_ganador = d[p["name"]]["resultados"][k]
 
         d[p["name"]]["ganador"] = name_ganador
-        d[p["name"]]["cambioDePartido"] = name_ganador == partidos_in_charge[p["name"]]
+        d[p["name"]]["cambioDePartido"] = name_ganador != partidos_in_charge[p["name"]]
     else:
         d[p["name"]] = {
             "votos_nulos":votos_nulos.to_dict()["votos"],
             "resultados":resultados.to_dict()["votos"],
             "ganador":ganador,
-            "cambioDePartido": ganador == partidos_in_charge[p["name"]],
+            "cambioDePartido": ganador != partidos_in_charge[p["name"]],
             "votos_totales": votos_totales.to_dict()["votos"]
         }
     for p in resultados.to_dict()["votos"]:
         if p not in partidos:
             partidos.append(p)
-with open("observableData.json","w") as fw:
+with open("observableData.json","w",encoding="utf-8") as fw:
     json.dump(d,fw,indent=True)

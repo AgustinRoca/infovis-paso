@@ -1,45 +1,45 @@
 import csv
 
-import pandas as pd
+from main import parse_csvs, calcular_tercera_fuerza, leer_geojson
 
-from main import parse_csvs, calcular_tercera_fuerza
+def ids_del_geojson():
+    """El ID que usan positions.r y parejo.r para unir los CSV con el GeoJSON: la posicion de la provincia en el
+    GeoJSON, contando desde 1"""
+    return {feature['properties']['nombre']: i + 1 for i, feature in enumerate(leer_geojson()['features'])}
 
-def generate_positions_csv(provincias):
-    terceras_fuerzas = None
-    for nombre in provincias:
-        if terceras_fuerzas is None:
-            terceras_fuerzas = calcular_tercera_fuerza(provincias[nombre]['Data'], nombre)
-        else:
-            terceras_fuerzas = pd.concat([terceras_fuerzas, calcular_tercera_fuerza(provincias[nombre]['Data'], nombre)])
+def votos_por_agrupacion(provincias):
+    """Votos positivos de cada agrupacion (sumando todos los cargos), de la mas votada a la menos votada"""
+    return {nombre: provincias[nombre]['Data'].groupby('Agrupacion')['votos'].sum()
+                .sort_values(ascending=False).reset_index(name='votos')
+            for nombre in provincias}
 
-    with open('positions.csv', 'w', newline='') as csvfile:
+def generate_positions_csv(provincias, votos, path='positions.csv'):
+    ids = ids_del_geojson()
+    with open(path, 'w', newline='', encoding='utf-8') as csvfile:
         writer = csv.writer(csvfile, delimiter=';')
-        writer.writerow(['Provincia', 'Partido', 'Posicion'])
+        writer.writerow(['ID', 'Provincia', 'Partido', 'Posicion'])
         for nombre in provincias:
-            df = provincias[nombre]['Data']
-            partido = terceras_fuerzas.loc[terceras_fuerzas['Provincia'] == nombre].iloc[0]['Agrupacion']
-            writer.writerow([nombre, partido, df.loc[df['Agrupacion'] == partido].index[0]])
+            partido = calcular_tercera_fuerza(provincias[nombre]['Data'], nombre).iloc[0]['Agrupacion']
+            df = votos[nombre]
+            posicion = df.index[df['Agrupacion'] == partido][0] + 1  # 1 es la mas votada
+            writer.writerow([ids[nombre], nombre, partido, posicion])
 
-def generate_contested_csv(provincias):
-    with open('parejo.csv', 'w', newline='') as csvfile:
+def generate_contested_csv(provincias, votos, path='parejo.csv'):
+    """Que tan pareja fue la eleccion: la suma de las distancias de los porcentajes de las tres agrupaciones mas
+    votadas a su promedio (cuanto menor, mas pareja)"""
+    ids = ids_del_geojson()
+    with open(path, 'w', newline='', encoding='utf-8') as csvfile:
         writer = csv.writer(csvfile, delimiter=';')
-        writer.writerow(['Provincia', 'Parejo'])
+        writer.writerow(['ID', 'Provincia', 'Variedad'])
 
         for nombre in provincias:
-            votos_totales = provincias[nombre]['Data'].groupby('Agrupacion')['votos'].sum().reset_index(name='votos').sum()['votos']
-            df = provincias[nombre]['Data'].iloc[:3]
-            df.loc[:, 'votos'] = df['votos'].apply(lambda x: x/votos_totales)
-
-            mean = df['votos'].mean()
-            df.loc[:, 'votos'] = df['votos'].apply(lambda x: abs(x - mean))
-            parejo = df['votos'].sum()
-            writer.writerow([nombre, parejo])
+            porcentajes = votos[nombre]['votos'].iloc[:3] / votos[nombre]['votos'].sum()
+            parejo = (porcentajes - porcentajes.mean()).abs().sum()
+            writer.writerow([ids[nombre], nombre, parejo])
 
 
-provincias = parse_csvs()
-for nombre in provincias:
-    provincias[nombre]['Data'] = provincias[nombre]['Data'].groupby('Agrupacion')['votos'].sum().reset_index(
-        name='votos').sort_values('votos', ascending=False).reset_index()
-generate_positions_csv(provincias)
-generate_contested_csv(provincias)
-
+if __name__ == '__main__':
+    provincias = parse_csvs()
+    votos = votos_por_agrupacion(provincias)
+    generate_positions_csv(provincias, votos)
+    generate_contested_csv(provincias, votos)
