@@ -1,39 +1,12 @@
 {
- "Corrientes": {
-  "votos_nulos": 23589,
-  "resultados": {
-   "COMPROMISO FEDERAL": 21925,
-   "ECO + VAMOS CORRIENTES": 658301,
-   "FRENTE DE TODOS": 383713,
-   "VAMOS CON VOS": 30962
-  },
-  "ganador": "ECO + VAMOS CORRIENTES",
-  "cambioDePartido": true,
-  "votos_totales": 1142222
- },
- "San Juan": {
-  "votos_nulos": 11151,
-  "resultados": {
-   "CONSENSO ISHCHIGUALASTO": 33585,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 25723,
-   "FRENTE DE TODOS": 160103,
-   "JUNTOS POR EL CAMBIO": 142781
-  },
-  "ganador": "FRENTE DE TODOS",
-  "cambioDePartido": true,
-  "votos_totales": 385008
- },
  "Buenos Aires": {
   "votos_nulos": 393916,
   "resultados": {
    "+ VALORES": 120690,
-   "ADN SAN ISIDRO": 1767,
    "AVANZA LIBERTAD": 1161605,
    "CELESTE PROVIDA": 43993,
    "CONSERVADOR POPULAR": 68185,
-   "CONVOCACION CIVICA": 20117,
    "CORRIENTE DE PENSAMIENTO BONAERENSE": 35286,
-   "ENCUENTRO VECINAL EN ACCION": 4890,
    "ESPERANZA DEL PUEBLO": 14336,
    "FEDERAL": 154052,
    "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 1295387,
@@ -43,7 +16,6 @@
    "FRENTE VAMOS CON VOS": 930314,
    "HUMANISTA": 47039,
    "JUNTOS": 9431160,
-   "JUNTOS POR HURLINGHAM": 979,
    "JUSTICIA Y DIGNIDAD PATRIOTICA": 8537,
    "LABORISTA": 2817,
    "MORAL Y PROGRESO": 2877,
@@ -54,16 +26,33 @@
    "PROYECTO JUSTO, SOCIAL Y HUMANISTA": 23386,
    "RENOVADOR FEDERAL": 48624,
    "REPUBLICANO FEDERAL": 236884,
-   "SUMEMOS PILAR": 2064,
    "TODOS POR BUENOS AIRES": 134329,
    "UNIDAD SOCIAL": 8123,
    "UNION CELESTE Y BLANCO": 242019,
    "UNION POR TODOS": 134090,
    "VERDE": 41828,
    "VOCACION SOCIAL": 234958,
+   "ADN SAN ISIDRO": 1767,
+   "CONVOCACION CIVICA": 20117,
+   "ENCUENTRO VECINAL EN ACCION": 4890,
+   "ENCUENTRO VECINAL G. RODRIGUEZ": 362,
+   "SUMEMOS PILAR": 2064,
+   "UNION VECINAL INDEPENDIENTE": 541,
+   "JUNTOS POR HURLINGHAM": 979,
    "MISION,ACCION COMPROMISO": 1463,
    "NUEVA ALTERNATIVA CARME\u00d1A": 2454,
    "PROYECTO JUSTO,SOCIAL Y HUMANISTA": 1204,
+   "ACCION VECINAL POR BRANDSEN": 525,
+   "AGRUPACION MUNICIPAL PARTICIPAR": 2121,
+   "UNION BERISSENSE": 596,
+   "AGRUPACION MUNICIPAL PRIMERO LOBOS": 1292,
+   "PERONENSES PRIMERO": 7217,
+   "AC. VECINAL GRAL. VILLEGAS": 956,
+   "INNOVAR BRAGADO": 1449,
+   "NUEVA DIRIGENCIA": 269,
+   "PRIMERO CHIVILCOY": 9960,
+   "U. VECINAL DEL PARTIDO DE T. LAUQUEN": 815,
+   "UNIDOS POR PEHUAJO": 589,
    "ACCION MARPLATENSE": 11730,
    "ACCION TANDILENSE": 3191,
    "AGRUPACION COMUNAL TRANSFORMADORA": 5179,
@@ -78,21 +67,6 @@
    "UNIDOS PINAMAR": 1087,
    "UNIDOS POR LA COSTA": 966,
    "VECINOS EN ACCION PINAMAR": 1486,
-   "AC. VECINAL GRAL. VILLEGAS": 956,
-   "INNOVAR BRAGADO": 1449,
-   "NUEVA DIRIGENCIA": 269,
-   "PRIMERO CHIVILCOY": 9960,
-   "U. VECINAL DEL PARTIDO DE T. LAUQUEN": 815,
-   "UNIDOS POR PEHUAJO": 589,
-   "AGRUPACION MUNICIPAL PRIMERO LOBOS": 1292,
-   "PERONENSES PRIMERO": 7217,
-   "ENCUENTRO VECINAL G. RODRIGUEZ": 362,
-   "UNION VECINAL INDEPENDIENTE": 541,
-   "PODEMOS AZUL": 5224,
-   "PRIMERO BOLIVAR": 643,
-   "ACCION VECINAL POR BRANDSEN": 525,
-   "AGRUPACION MUNICIPAL PARTICIPAR": 2121,
-   "UNION BERISSENSE": 596,
    "ACCION POR TORNQUIST": 1400,
    "ACCION POR VILLARINO": 3572,
    "BIEN COMUN POR ROSALES": 4419,
@@ -101,190 +75,13 @@
    "TODOS POR BAHIA": 3367,
    "TODOS POR SAAVEDRA": 2157,
    "UNION VECINAL DE A. GONZALES CHAVES": 1090,
-   "UNION VECINAL SALLIQUELO": 922
+   "UNION VECINAL SALLIQUELO": 922,
+   "PODEMOS AZUL": 5224,
+   "PRIMERO BOLIVAR": 643
   },
   "ganador": "JUNTOS",
-  "cambioDePartido": false,
+  "cambioDePartido": true,
   "votos_totales": 25596952
- },
- "Mendoza": {
-  "votos_nulos": 171185,
-  "resultados": {
-   "CAMBIA MENDOZA": 2136489,
-   "COMPROMISO FEDERAL": 160732,
-   "DE LOS JUBILADOS": 113558,
-   "DIGNIDAD POPULAR": 29805,
-   "FEDERAL": 175498,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 239875,
-   "FRENTE DE TODOS": 1250809,
-   "NUEVOS RUMBOS": 2167,
-   "VAMOS ! MENDOCINOS": 180765,
-   "VERDE": 277853
-  },
-  "ganador": "CAMBIA MENDOZA",
-  "cambioDePartido": true,
-  "votos_totales": 5143883
- },
- "Tierra del Fuego, Ant\u00e1rtida e Islas del Atl\u00e1ntico Sur": {
-  "votos_nulos": 9256,
-  "resultados": {
-   "FRENTE DE TODOS": 30343,
-   "JUNTOS POR EL CAMBIO TIERRA DEL FUEGO": 33562,
-   "MOVIMIENTO AL SOCIALISMO": 1851,
-   "MOVIMIENTO POPULAR FUEGUINO": 2923,
-   "OBRERO": 4044,
-   "REPUBLICANOS UNIDOS": 5652,
-   "SOMOS FUEGUINOS": 11469
-  },
-  "ganador": "JUNTOS POR EL CAMBIO TIERRA DEL FUEGO",
-  "cambioDePartido": false,
-  "votos_totales": 101464
- },
- "Santiago del Estero": {
-  "votos_nulos": 9490,
-  "resultados": {
-   "FRENTE CIVICO POR SANTIAGO": 289204,
-   "FRENTE PATRIOTICO LABORISTA": 43413,
-   "FRENTE RENOVADOR": 49806,
-   "JUNTOS POR EL CAMBIO": 81201,
-   "MOVIMIENTO LIBRES DEL SUR": 20051,
-   "MOVIMIENTO SOCIALISTA DE LOS TRABAJADORES": 7059,
-   "POR UN SANTIAGO OBRERO": 8640,
-   "UNITE POR LA LIBERTAD Y LA DIGNIDAD": 12419
-  },
-  "ganador": "FRENTE CIVICO POR SANTIAGO",
-  "cambioDePartido": true,
-  "votos_totales": 530333
- },
- "Misiones": {
-  "votos_nulos": 13267,
-  "resultados": {
-   "DEL OBRERO": 19957,
-   "FRENTE DE TODOS": 107239,
-   "FRENTE JUNTOS POR EL CAMBIO": 243295,
-   "FRENTE RENOVADOR DE LA CONCORDIA": 197494,
-   "LIBERTAD,VALORES Y CAMBIO": 19177
-  },
-  "ganador": "FRENTE JUNTOS POR EL CAMBIO",
-  "cambioDePartido": false,
-  "votos_totales": 618267
- },
- "Catamarca": {
-  "votos_nulos": 11405,
-  "resultados": {
-   "CON VOS PODEMOS": 9773,
-   "CORRIENTE DE PENSAMIENTO BONAERENSE": 7391,
-   "FRENTE AMPLIO CATAMARQUE\u00d1O": 32695,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 22089,
-   "FRENTE DE TODOS": 401929,
-   "FRENTE UNIDOS POR SAN JOSE": 1429,
-   "JUNTOS POR EL CAMBIO": 230938,
-   "MOVIMIENTO INTEGRADOR SANTARROSE\u00d1O": 613,
-   "NUEVO ESPACIO CIUDADANO N.E.C.": 116,
-   "PARTICIPACION POPULAR": 107,
-   "RENACER POLITICO Y SOCIAL": 7673,
-   "SOMOS FRAY MAMERTO ESQUI\u00da": 430,
-   "UNIDOS POR SANTA ROSA": 4891
-  },
-  "ganador": "FRENTE DE TODOS",
-  "cambioDePartido": true,
-  "votos_totales": 783194
- },
- "La Rioja": {
-  "votos_nulos": 6608,
-  "resultados": {
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 8918,
-   "FRENTE DE TODOS": 91855,
-   "MOVIMIENTO AL SOCIALISMO": 2303,
-   "UNIDOS": 19263,
-   "UNION DEL CENTRO DEMOCRATICO": 8112,
-   "VAMOS LA RIOJA": 40714
-  },
-  "ganador": "FRENTE DE TODOS",
-  "cambioDePartido": true,
-  "votos_totales": 182167
- },
- "San Luis": {
-  "votos_nulos": 11203,
-  "resultados": {
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 6239,
-   "FUERZA SAN LUIS": 94574,
-   "GEN": 1449,
-   "MOVIMIENTO AL SOCIALISMO": 1182,
-   "MOVIMIENTO LIBRES DEL SUR": 3857,
-   "TODOS UNIDOS": 5166,
-   "UNIDOS POR SAN LUIS": 118774,
-   "UNI\u00d3N C\u00cdVICA RADICAL": 16277
-  },
-  "ganador": "UNIDOS POR SAN LUIS",
-  "cambioDePartido": false,
-  "votos_totales": 264661
- },
- "La Pampa": {
-  "votos_nulos": 14726,
-  "resultados": {
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 18667,
-   "FRENTE DE TODOS": 146491,
-   "JUNTOS POR EL CAMBIO": 186975,
-   "MOVIMIENTO AL SOCIALISMO": 8793,
-   "SOCIALISTA": 10096
-  },
-  "ganador": "JUNTOS POR EL CAMBIO",
-  "cambioDePartido": false,
-  "votos_totales": 398172
- },
- "Tucum\u00e1n": {
-  "votos_nulos": 40717,
-  "resultados": {
-   "ACUERDO FEDERAL": 5304,
-   "FRENTE AMPLIO POR TUCUM\u00c1N": 51332,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 39638,
-   "FRENTE DE TODOS": 952631,
-   "FRENTE GRANDE": 9384,
-   "FUERZA REPUBLICANA": 142309,
-   "JUNTOS POR EL CAMBIO JXC": 679005,
-   "POL\u00cdTICA OBRERA": 21493
-  },
-  "ganador": "FRENTE DE TODOS",
-  "cambioDePartido": true,
-  "votos_totales": 1981137
- },
- "C\u00f3rdoba": {
-  "votos_nulos": 107586,
-  "resultados": {
-   "DE LA CONCERTACI\u00d3N FORJA": 11996,
-   "DEM\u00d3CRATA": 26411,
-   "ENCUENTRO VECINAL C\u00d3RDOBA": 127864,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 156427,
-   "FRENTE DE TODOS": 396974,
-   "HACEMOS POR C\u00d3RDOBA": 890986,
-   "HUMANISTA": 24718,
-   "JUNTOS POR EL CAMBIO": 1733510,
-   "LA LIBERTAD AVANZA": 57546,
-   "MOVIMIENTO AL SOCIALISMO": 15479,
-   "MOVIMIENTO LIBRES DEL SUR": 20594,
-   "POPULAR": 12215,
-   "UNI\u00d3N POPULAR FEDERAL": 77744
-  },
-  "ganador": "JUNTOS POR EL CAMBIO",
-  "cambioDePartido": false,
-  "votos_totales": 3745880
- },
- "Salta": {
-  "votos_nulos": 30892,
-  "resultados": {
-   "FELICIDAD": 20358,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 28987,
-   "FRENTE DE TODOS": 172550,
-   "FRENTE SI + PRS": 61300,
-   "JUNTOS POR EL CAMBIO +": 170156,
-   "MOVIMIENTO AL SOCIALISMO": 4289,
-   "POLITICA OBRERA": 16261,
-   "UNIDOS POR SALTA": 69385
-  },
-  "ganador": "FRENTE DE TODOS",
-  "cambioDePartido": false,
-  "votos_totales": 605097
  },
  "CABA": {
   "votos_nulos": 63660,
@@ -305,21 +102,29 @@
    "SOCIALISTA AUT\u00c9NTICO": 24641
   },
   "ganador": "JUNTOS POR EL CAMBIO",
-  "cambioDePartido": true,
+  "cambioDePartido": false,
   "votos_totales": 3617507
  },
- "Santa Cruz": {
-  "votos_nulos": 10324,
+ "Catamarca": {
+  "votos_nulos": 11405,
   "resultados": {
-   "CAMBIA SANTA CRUZ": 58504,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 11902,
-   "FRENTE DE TODOS": 40111,
-   "MOVIMIENTO AL SOCIALISMO": 2649,
-   "SOMOS ENERG\u00cdA PARA RENOVAR SANTA CRUZ -SER-": 35511
+   "CON VOS PODEMOS": 9773,
+   "CORRIENTE DE PENSAMIENTO BONAERENSE": 7391,
+   "FRENTE AMPLIO CATAMARQUE\u00d1O": 32695,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 22089,
+   "FRENTE DE TODOS": 401929,
+   "FRENTE UNIDOS POR SAN JOSE": 1429,
+   "JUNTOS POR EL CAMBIO": 230938,
+   "MOVIMIENTO INTEGRADOR SANTARROSE\u00d1O": 613,
+   "NUEVO ESPACIO CIUDADANO N.E.C.": 116,
+   "PARTICIPACION POPULAR": 107,
+   "RENACER POLITICO Y SOCIAL": 7673,
+   "SOMOS FRAY MAMERTO ESQUI\u00da": 430,
+   "UNIDOS POR SANTA ROSA": 4891
   },
-  "ganador": "CAMBIA SANTA CRUZ",
+  "ganador": "FRENTE DE TODOS",
   "cambioDePartido": false,
-  "votos_totales": 162025
+  "votos_totales": 783194
  },
  "Chaco": {
   "votos_nulos": 20756,
@@ -338,8 +143,54 @@
    "VAMOS CON VOS": 21169
   },
   "ganador": "CHACO CAMBIA + JUNTOS POR EL CAMBIO",
-  "cambioDePartido": false,
+  "cambioDePartido": true,
   "votos_totales": 1151241
+ },
+ "Chubut": {
+  "votos_nulos": 38000,
+  "resultados": {
+   "CHUBUT SOMOS TODOS": 72661,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 51235,
+   "FRENTE DE TODOS": 145226,
+   "INDEPENDIENTE DEL CHUBUT": 39925,
+   "JUNTOS POR EL CAMBIO CHUBUT": 216184
+  },
+  "ganador": "JUNTOS POR EL CAMBIO CHUBUT",
+  "cambioDePartido": true,
+  "votos_totales": 586293
+ },
+ "Corrientes": {
+  "votos_nulos": 23589,
+  "resultados": {
+   "COMPROMISO FEDERAL": 21925,
+   "ECO + VAMOS CORRIENTES": 658301,
+   "FRENTE DE TODOS": 383713,
+   "VAMOS CON VOS": 30962
+  },
+  "ganador": "ECO + VAMOS CORRIENTES",
+  "cambioDePartido": false,
+  "votos_totales": 1142222
+ },
+ "C\u00f3rdoba": {
+  "votos_nulos": 107586,
+  "resultados": {
+   "DE LA CONCERTACI\u00d3N FORJA": 11996,
+   "DEM\u00d3CRATA": 26411,
+   "ENCUENTRO VECINAL C\u00d3RDOBA": 127864,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 156427,
+   "FRENTE DE TODOS": 396974,
+   "HACEMOS POR C\u00d3RDOBA": 890986,
+   "HUMANISTA": 24718,
+   "JUNTOS POR EL CAMBIO": 1733510,
+   "LA LIBERTAD AVANZA": 57546,
+   "MOVIMIENTO AL SOCIALISMO": 15479,
+   "MOVIMIENTO LIBRES DEL SUR": 20594,
+   "POPULAR": 12215,
+   "UNI\u00d3N POPULAR FEDERAL": 77744
+  },
+  "ganador": "JUNTOS POR EL CAMBIO",
+  "cambioDePartido": true,
+  "votos_totales": 3745880
  },
  "Entre R\u00edos": {
   "votos_nulos": 30586,
@@ -353,8 +204,20 @@
    "SOCIALISTA": 27808
   },
   "ganador": "JUNTOS POR ENTRE R\u00cdOS",
-  "cambioDePartido": false,
+  "cambioDePartido": true,
   "votos_totales": 800807
+ },
+ "Formosa": {
+  "votos_nulos": 5347,
+  "resultados": {
+   "FRENTE DE TODOS": 150154,
+   "FRENTE ESTAMOS CON VOS": 59375,
+   "JUNTOS POR FORMOSA LIBRE": 90083,
+   "PRINCIPIOS Y CONVICCI\u00d3N": 8303
+  },
+  "ganador": "FRENTE DE TODOS",
+  "cambioDePartido": false,
+  "votos_totales": 317396
  },
  "Jujuy": {
   "votos_nulos": 13500,
@@ -364,8 +227,66 @@
    "FRENTE DE TODOS": 99134
   },
   "ganador": "CAMBIA JUJUY",
-  "cambioDePartido": true,
+  "cambioDePartido": false,
   "votos_totales": 363926
+ },
+ "La Pampa": {
+  "votos_nulos": 14726,
+  "resultados": {
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 18667,
+   "FRENTE DE TODOS": 146491,
+   "JUNTOS POR EL CAMBIO": 186975,
+   "MOVIMIENTO AL SOCIALISMO": 8793,
+   "SOCIALISTA": 10096
+  },
+  "ganador": "JUNTOS POR EL CAMBIO",
+  "cambioDePartido": true,
+  "votos_totales": 398172
+ },
+ "La Rioja": {
+  "votos_nulos": 6608,
+  "resultados": {
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 8918,
+   "FRENTE DE TODOS": 91855,
+   "MOVIMIENTO AL SOCIALISMO": 2303,
+   "UNIDOS": 19263,
+   "UNION DEL CENTRO DEMOCRATICO": 8112,
+   "VAMOS LA RIOJA": 40714
+  },
+  "ganador": "FRENTE DE TODOS",
+  "cambioDePartido": false,
+  "votos_totales": 182167
+ },
+ "Mendoza": {
+  "votos_nulos": 171185,
+  "resultados": {
+   "CAMBIA MENDOZA": 2136489,
+   "COMPROMISO FEDERAL": 160732,
+   "DE LOS JUBILADOS": 113558,
+   "DIGNIDAD POPULAR": 29805,
+   "FEDERAL": 175498,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 239875,
+   "FRENTE DE TODOS": 1250809,
+   "NUEVOS RUMBOS": 2167,
+   "VAMOS ! MENDOCINOS": 180765,
+   "VERDE": 277853
+  },
+  "ganador": "CAMBIA MENDOZA",
+  "cambioDePartido": false,
+  "votos_totales": 5143883
+ },
+ "Misiones": {
+  "votos_nulos": 13267,
+  "resultados": {
+   "DEL OBRERO": 19957,
+   "FRENTE DE TODOS": 107239,
+   "FRENTE JUNTOS POR EL CAMBIO": 243295,
+   "FRENTE RENOVADOR DE LA CONCORDIA": 197494,
+   "LIBERTAD,VALORES Y CAMBIO": 19177
+  },
+  "ganador": "FRENTE JUNTOS POR EL CAMBIO",
+  "cambioDePartido": true,
+  "votos_totales": 618267
  },
  "Neuqu\u00e9n": {
   "votos_nulos": 25692,
@@ -380,8 +301,79 @@
    "SOCIALISTA": 8040
   },
   "ganador": "MOVIMIENTO POPULAR NEUQUINO",
-  "cambioDePartido": true,
+  "cambioDePartido": false,
   "votos_totales": 393308
+ },
+ "R\u00edo Negro": {
+  "votos_nulos": 23091,
+  "resultados": {
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 18882,
+   "FRENTE DE TODOS": 88224,
+   "JUNTOS POR EL CAMBIO": 95443,
+   "JUNTOS SOMOS RIO NEGRO": 122612,
+   "MOVIMIENTO AL SOCIALISMO": 9369,
+   "SOCIALISTA": 9219
+  },
+  "ganador": "JUNTOS SOMOS RIO NEGRO",
+  "cambioDePartido": false,
+  "votos_totales": 376195
+ },
+ "Salta": {
+  "votos_nulos": 30892,
+  "resultados": {
+   "FELICIDAD": 20358,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 28987,
+   "FRENTE DE TODOS": 172550,
+   "FRENTE SI + PRS": 61300,
+   "JUNTOS POR EL CAMBIO +": 170156,
+   "MOVIMIENTO AL SOCIALISMO": 4289,
+   "POLITICA OBRERA": 16261,
+   "UNIDOS POR SALTA": 69385
+  },
+  "ganador": "FRENTE DE TODOS",
+  "cambioDePartido": true,
+  "votos_totales": 605097
+ },
+ "San Juan": {
+  "votos_nulos": 11151,
+  "resultados": {
+   "CONSENSO ISHCHIGUALASTO": 33585,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 25723,
+   "FRENTE DE TODOS": 160103,
+   "JUNTOS POR EL CAMBIO": 142781
+  },
+  "ganador": "FRENTE DE TODOS",
+  "cambioDePartido": false,
+  "votos_totales": 385008
+ },
+ "San Luis": {
+  "votos_nulos": 11203,
+  "resultados": {
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 6239,
+   "FUERZA SAN LUIS": 94574,
+   "GEN": 1449,
+   "MOVIMIENTO AL SOCIALISMO": 1182,
+   "MOVIMIENTO LIBRES DEL SUR": 3857,
+   "TODOS UNIDOS": 5166,
+   "UNIDOS POR SAN LUIS": 118774,
+   "UNI\u00d3N C\u00cdVICA RADICAL": 16277
+  },
+  "ganador": "UNIDOS POR SAN LUIS",
+  "cambioDePartido": true,
+  "votos_totales": 264661
+ },
+ "Santa Cruz": {
+  "votos_nulos": 10324,
+  "resultados": {
+   "CAMBIA SANTA CRUZ": 58504,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 11902,
+   "FRENTE DE TODOS": 40111,
+   "MOVIMIENTO AL SOCIALISMO": 2649,
+   "SOMOS ENERG\u00cdA PARA RENOVAR SANTA CRUZ -SER-": 35511
+  },
+  "ganador": "CAMBIA SANTA CRUZ",
+  "cambioDePartido": true,
+  "votos_totales": 162025
  },
  "Santa Fe": {
   "votos_nulos": 193144,
@@ -401,46 +393,54 @@
    "UNITE POR LA LIBERTAD Y LA DIGNIDAD": 95175
   },
   "ganador": "JUNTOS POR EL CAMBIO",
-  "cambioDePartido": false,
+  "cambioDePartido": true,
   "votos_totales": 3512442
  },
- "Chubut": {
-  "votos_nulos": 38000,
+ "Santiago del Estero": {
+  "votos_nulos": 9490,
   "resultados": {
-   "CHUBUT SOMOS TODOS": 72661,
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 51235,
-   "FRENTE DE TODOS": 145226,
-   "INDEPENDIENTE DEL CHUBUT": 39925,
-   "JUNTOS POR EL CAMBIO CHUBUT": 216184
+   "FRENTE CIVICO POR SANTIAGO": 289204,
+   "FRENTE PATRIOTICO LABORISTA": 43413,
+   "FRENTE RENOVADOR": 49806,
+   "JUNTOS POR EL CAMBIO": 81201,
+   "MOVIMIENTO LIBRES DEL SUR": 20051,
+   "MOVIMIENTO SOCIALISTA DE LOS TRABAJADORES": 7059,
+   "POR UN SANTIAGO OBRERO": 8640,
+   "UNITE POR LA LIBERTAD Y LA DIGNIDAD": 12419
   },
-  "ganador": "JUNTOS POR EL CAMBIO CHUBUT",
+  "ganador": "FRENTE CIVICO POR SANTIAGO",
   "cambioDePartido": false,
-  "votos_totales": 586293
+  "votos_totales": 530333
  },
- "Formosa": {
-  "votos_nulos": 5347,
+ "Tierra del Fuego, Ant\u00e1rtida e Islas del Atl\u00e1ntico Sur": {
+  "votos_nulos": 9256,
   "resultados": {
-   "FRENTE DE TODOS": 150154,
-   "FRENTE ESTAMOS CON VOS": 59375,
-   "JUNTOS POR FORMOSA LIBRE": 90083,
-   "PRINCIPIOS Y CONVICCI\u00d3N": 8303
+   "FRENTE DE TODOS": 30343,
+   "JUNTOS POR EL CAMBIO TIERRA DEL FUEGO": 33562,
+   "MOVIMIENTO AL SOCIALISMO": 1851,
+   "MOVIMIENTO POPULAR FUEGUINO": 2923,
+   "OBRERO": 4044,
+   "REPUBLICANOS UNIDOS": 5652,
+   "SOMOS FUEGUINOS": 11469
+  },
+  "ganador": "JUNTOS POR EL CAMBIO TIERRA DEL FUEGO",
+  "cambioDePartido": true,
+  "votos_totales": 101464
+ },
+ "Tucum\u00e1n": {
+  "votos_nulos": 40717,
+  "resultados": {
+   "ACUERDO FEDERAL": 5304,
+   "FRENTE AMPLIO POR TUCUM\u00c1N": 51332,
+   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 39638,
+   "FRENTE DE TODOS": 952631,
+   "FRENTE GRANDE": 9384,
+   "FUERZA REPUBLICANA": 142309,
+   "JUNTOS POR EL CAMBIO JXC": 679005,
+   "POL\u00cdTICA OBRERA": 21493
   },
   "ganador": "FRENTE DE TODOS",
-  "cambioDePartido": true,
-  "votos_totales": 317396
- },
- "R\u00edo Negro": {
-  "votos_nulos": 23091,
-  "resultados": {
-   "FRENTE DE IZQUIERDA Y DE TRABAJADORES - UNIDAD": 18882,
-   "FRENTE DE TODOS": 88224,
-   "JUNTOS POR EL CAMBIO": 95443,
-   "JUNTOS SOMOS RIO NEGRO": 122612,
-   "MOVIMIENTO AL SOCIALISMO": 9369,
-   "SOCIALISTA": 9219
-  },
-  "ganador": "JUNTOS SOMOS RIO NEGRO",
-  "cambioDePartido": true,
-  "votos_totales": 376195
+  "cambioDePartido": false,
+  "votos_totales": 1981137
  }
 }
